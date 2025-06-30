@@ -1,0 +1,58 @@
+@api = http://localhost:4000/empleados
+
+{{api}}
+
+###
+POST {{api}}
+Content-Type: application/json
+
+{
+   "Name" :"angelillo el pillo",
+   "Description" :"angelillo es un pillo un maldito pillo",
+   "Qty":24
+}
+
+###
+{{api}}/2
+
+### delete product 
+DELETE {{api}}/13
+
+
+###TAVM empleado
+{{api}}/tavm/TV016150360
+
+###LP request
+{{api}}/epicor/X10000005
+
+
+###assignments
+{{api}}/akey/49353959
+
+###akey x job
+{{api}}/job/1028108
+
+###ubicacion cashier
+{{api}}/cashierubi/A10
+
+###email
+POST {{api}}/email
+Content-Type: application/json
+
+{
+   "to":"omarmejia@julianelectric.com",
+   "subject":"test from react",
+   "text":"texto desde react siuuuuuuuuuuu"
+}
+
+###actualizar 1 akey
+PUT {{api}}/updateCashier1/49354144
+Content-Type: application/json
+
+{
+   
+   "EmpAkey":"omar omar registro aqui "
+}
+
+###obtenerJobCashier
+{{api}}/jobLocal/1028108
